@@ -8,7 +8,7 @@ const app  = express();
 const PORT = 5000;
 
 // CORS — React frontend se connect hone dega
-app.use(cors({ origin: "http://localhost:5173" }));
+app.use(cors({ origin: "*" }));
 app.use(express.json());
 
 // Uploaded files publicly accessible banao
